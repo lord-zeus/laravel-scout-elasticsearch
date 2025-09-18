@@ -1,0 +1,35 @@
+{
+  "name": "tamz/laravel-scout-elasticsearch",
+  "description": "Elasticsearch driver for Laravel Scout (Laravel 11+ & Elasticsearch 8+)",
+  "type": "library",
+  "require": {
+    "php": "^8.2",
+    "laravel/scout": "^10.0",
+    "elastic/elasticsearch": "^8.12",
+    "illuminate/support": "^10.0|^11.0",
+    "illuminate/database": "^10.0|^11.0"
+  },
+  "require-dev": {
+    "orchestra/testbench": "^8.0",
+    "phpunit/phpunit": "^10.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "TamZ\\ScoutElasticSearch\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "TamZ\\ScoutElasticSearch\\Tests\\": "tests/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "TamZ\\ScoutElasticSearch\\ElasticSearchServiceProvider"
+      ]
+    }
+  },
+  "minimum-stability": "stable",
+  "license": "MIT"
+}
